@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ivoyogurt — Panel del Revendedor</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="screen">
+    <div class="content" style="padding-bottom:0;">
+      <div class="row" style="margin-bottom:20px;">
+        <button class="avatar-btn" onclick="pantallaNoIncluida()">👤</button>
+        <h1 style="font-size:19px; font-weight:700; margin:10;">Maria Castro</h1>
+        <span style="width:40px;"></span>
+      </div>
+
+      <div class="hero-photo" style="height:144px; margin-bottom:-20px;">
+       <img src="assets/foto-product.png"  style="width:110%; height:110%; object-fit:cover;">
+      </div>
+      <div class="text-center" style="margin-bottom:50px; color:var(--border); letter-spacing:4px;">● ○ ○ ○ ○</div>
+
+      <div class="card" style="margin-bottom:12px;">
+        <div class="row stepper" data-producto="natural">
+          <div class="row-left">
+            <div class="icon-chip" style="background:var(--mint);">🥛</div>
+            <div>
+              <p class="row-title">Yogurt Natural</p>
+              <p class="row-sub">$1.20 c/u</p>
+            </div>
+          </div>
+          <div class="stepper-controls" style="display:flex; align-items:center; gap:10px;">
+            <button class="minus" aria-label="Restar">−</button>
+            <span class="qty">2</span>
+            <button class="plus" aria-label="Sumar">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:12px;">
+        <div class="row stepper" data-producto="fresa">
+          <div class="row-left">
+            <div class="icon-chip" style="background:var(--pink);">🍓</div>
+            <div>
+              <p class="row-title">Yogurt Fresa</p>
+              <p class="row-sub">$1.30 c/u</p>
+            </div>
+          </div>
+          <div class="stepper-controls" style="display:flex; align-items:center; gap:10px;">
+            <button class="minus" aria-label="Restar">−</button>
+            <span class="qty">2</span>
+            <button class="plus" aria-label="Sumar">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:20px;">
+        <div class="row stepper" data-producto="mora">
+          <div class="row-left">
+            <div class="icon-chip" style="background:var(--lavender);">🍇</div>
+            <div>
+              <p class="row-title">Yogurt Mora</p>
+              <p class="row-sub">$1.30 c/u</p>
+            </div>
+          </div>
+          <div class="stepper-controls" style="display:flex; align-items:center; gap:10px;">
+            <button class="minus" aria-label="Restar">−</button>
+            <span class="qty">2</span>
+            <button class="plus" aria-label="Sumar">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row" style="margin-bottom:20px;">
+        <span style="font-size:14px; font-weight:500;">Total estimado</span>
+        <span id="total-estimado" style="font-size:18px; font-weight:700; color:var(--navy);">$7.40</span>
+      </div>
+
+      <button id="enviar-pedido" class="btn-primary" style="margin-bottom:24px;">Enviar pedido</button>
+    </div>
+  </div>
+
+  <nav class="bottom-nav">
+    <a href="dashboard-revendedor.html" class="active"><span class="nav-icon">🏠</span>Inicio</a>
+    <a href="registrar-pago.html"><span class="nav-icon">💳</span>Pagar</a>
+    <a href="#" onclick="pantallaNoIncluida(); return false;"><span class="nav-icon">📦</span>Pedidos</a>
+    <a href="#" onclick="pantallaNoIncluida(); return false;"><span class="nav-icon">👤</span>Perfil</a>
+  </nav>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

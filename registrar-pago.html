@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ivoyogurt — Registrar pago</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="screen" style="padding-bottom:40px;">
+    <div class="topbar" style="padding-bottom:0;">
+      <button class="back-btn" onclick="location.href='dashboard-revendedor.html'">←</button>
+      <h1>Registrar pago</h1>
+    </div>
+
+    <div class="content">
+      <div class="card" style="background:var(--lavender); box-shadow:none; margin-bottom:24px;">
+        <p style="margin:0 0 8px; font-size:13px; font-weight:500; color:var(--navy);">Pedido #00231</p>
+        <p style="margin:0 0 4px; font-size:12px; color:var(--navy);">Monto a pagar</p>
+        <p style="margin:0; font-size:24px; font-weight:700; color:var(--navy);">$45.00</p>
+      </div>
+
+      <p style="font-size:14px; font-weight:500; margin:0 0 14px;">Método de pago</p>
+      <div style="display:flex; gap:8px; margin-bottom:20px; flex-wrap:wrap;">
+        <button class="badge selected metodo-pago">PayPal</button>
+        <button class="badge neutral metodo-pago">Zelle</button>
+        <button class="badge neutral metodo-pago">Pago movil</button>
+      </div>
+
+      <label for="comprobante" style="display:block; cursor:pointer;">
+        <div class="card" style="border:1.5px dashed var(--border); box-shadow:none; text-align:center; padding:28px 16px; margin-bottom:24px;">
+          <div class="icon-chip" style="background:var(--mint); margin:0 auto 8px;">📎</div>
+          <p id="upload-text" style="margin:0 0 4px; font-size:13px; font-weight:500;">Subir comprobante de pago</p>
+          <p style="margin:0; font-size:11px; color:var(--text-muted);">JPG, PNG o PDF</p>
+        </div>
+      </label>
+      <input type="file" id="comprobante" accept=".jpg,.jpeg,.png,.pdf" style="display:none;">
+
+      <button id="registrar-pago-btn" class="btn-primary">Registrar pago</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
